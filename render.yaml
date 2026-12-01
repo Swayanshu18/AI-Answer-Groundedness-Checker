@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ai-answer-groundedness-checker
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn web_server:app --bind 0.0.0.0:$PORT

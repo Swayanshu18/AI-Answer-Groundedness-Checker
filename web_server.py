@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from dataclasses import asdict
 
 from flask import Flask, jsonify, render_template, request
@@ -60,7 +61,9 @@ def _summary(results: list) -> dict[str, int]:
 
 
 def main() -> None:
-    app.run(host="127.0.0.1", port=5050, debug=False)
+    port = int(os.environ.get("PORT", "5050"))
+    host = os.environ.get("HOST", "0.0.0.0" if "PORT" in os.environ else "127.0.0.1")
+    app.run(host=host, port=port, debug=False)
 
 
 if __name__ == "__main__":
