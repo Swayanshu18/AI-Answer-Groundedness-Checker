@@ -1,0 +1,6 @@
+Customers may return unused items within 30 days of delivery for a full refund.
+Items must be in original packaging with all tags attached.
+Refunds are issued to the original payment method within 5 business days after we receive the returned item.
+Opened or used items are not eligible for return unless the product is defective.
+Shipping costs for returns are paid by the customer unless the return is due to our error.
+Contact support at returns@example.com to start a return; a prepaid label is not provided by default.
